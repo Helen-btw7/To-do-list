@@ -1,0 +1,54 @@
+.task{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 0;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.content{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.title{
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.time{
+    font-size: 16px;
+    color: #7c8494;
+}
+
+.actions{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.iconbutton{
+    border: none;
+    background: transparent;
+    color: #9ca3af;
+    font-size: 16px;
+}
+
+.checkbutton{
+    width: 30px;
+    height: 30px;
+    border: 1px solid #9ca3af;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.completed .title{
+    text-decoration: line-through;
+    color: #9ca3af;
+}
+
+.completed .checkbutton{
+    background-color: #4ade80;
+    border-color: #4ade80;
+}
