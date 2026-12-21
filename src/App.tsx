@@ -6,7 +6,8 @@ export function App() {
   return (
     <main className={styles.container}>
        <Header/>
-       <TaskItem/>
+       <TaskItem isCompleted={false} time="10:00" title="Tarefa 1"/>
+       <TaskItem isCompleted={false} time="09:00" title="Tarefa 2"/>
     </main>
   )
 }

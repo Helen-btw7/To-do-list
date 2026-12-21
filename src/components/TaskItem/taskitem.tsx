@@ -1,16 +1,18 @@
-import { Pencil } from "lucide-react";
-import { Trash } from "lucide-react";
-
-
+import { Pencil, Trash } from "lucide-react";
 import styles from './taskitem.module.css'
 
-export function TaskItem() {
-    let completed = false
+type TaskItemProps ={
+    title: string
+    time: string
+    isCompleted: boolean
+}
+
+export function TaskItem({isCompleted, time,title}:TaskItemProps) {
     return(
-        <div className={`${styles.task} ${completed ? styles.completed : ''}`}>
+        <div className={`${styles.task} ${isCompleted ? styles.completed : ''}`}>
             <div className={styles.content}>
-                <p className={styles.title}> Título</p>
-                <span className={styles.time}>Horário</span>
+                <p className={styles.title}> {title}</p>
+                <span className={styles.time}>{time}</span>
             </div>
             <div className={styles.actions}>
                 <button className={styles.iconbutton}><Pencil /></button>
