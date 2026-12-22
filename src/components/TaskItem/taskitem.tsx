@@ -15,8 +15,8 @@ export function TaskItem({isCompleted, time,title}:TaskItemProps) {
                 <span className={styles.time}>{time}</span>
             </div>
             <div className={styles.actions}>
-                <button className={styles.iconbutton}><Pencil /></button>
-                <button className={styles.iconbutton}><Trash /></button>
+                <button className={styles.iconbutton}><Pencil size={18}/></button>
+                <button className={styles.iconbutton}><Trash size={18}/></button>
                 <button className={styles.checkbutton}></button>
             </div>
         </div>
